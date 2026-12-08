@@ -2,7 +2,6 @@
 
 
 ###
-- 💼 **AI Research Intern** @ KTH Royal Institute of Technology, Flemingsberg 🇸🇪
 - 🎓 **MSc in AI** @ CentraleSupélec, Paris-Saclay University 🇫🇷
 - 🔭 My interests include **Graph Neural Networks**, **Geometric Deep Learning**, and **Computer Vision**.
 - 🩻 Currently doing my Master Thesis on **GNN-based Sinogram Completion**.
